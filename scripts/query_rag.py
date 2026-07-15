@@ -20,7 +20,7 @@ def extract_text(response_content):
     return str(response_content)
 
 def ask(question, k=4):
-    docs = vectorstore.similarity_search(question, k=k)
+    docs = vectorstore.max_marginal_relevance_search(question, k=k, fetch_k=15)
     context = "\n\n".join([f"[{d.metadata['source']}] {d.page_content}" for d in docs])
 
     prompt = f"""Answer the question using ONLY the context below. If the context doesn't contain the answer, say so clearly.
@@ -43,3 +43,5 @@ Answer:"""
 
 ask("What Indian startups have raised funding recently?")
 ask("Have there been any layoffs at Indian startups recently?")
+ask("What is happening with India's tech IPO market?")
+ask("Which sectors are seeing the most startup funding activity in India right now?")
