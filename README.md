@@ -27,4 +27,4 @@ NewsAPI's free tier only provides articles from the past 30 days, so this is a s
 Python, LangChain, Google Gemini API (embeddings + generation), ChromaDB, NewsAPI.org
 
 ## Live demo
-This project is best experienced by running `scripts/chat.py` locally to ask your own questions — the dashboard shows a fixed transcript since a live LLM chat can't run inside a static page. [Link to dashboard]
+This project is best experienced by running `scripts/chat.py` locally to ask your own questions — the dashboard shows a fixed transcript since a live LLM chat can't run inside a static page. https://munna54-8.github.io/startup-news-rag/dashboard/startup_rag_dashboard.html
